@@ -108,7 +108,7 @@ export default function MigrateStudents() {
                   <ul className="text-sm text-blue-800 space-y-2">
                     <li className="flex items-start gap-2">
                       <span className="text-blue-600 mt-0.5">•</span>
-                      <span>This tool migrates all student records from your current database to the SUIT system</span>
+                      <span>This tool migrates eligible students to SUITE up to the available paid slots.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-blue-600 mt-0.5">•</span>
@@ -139,7 +139,7 @@ export default function MigrateStudents() {
               </h2>
 
               <p className="text-sm text-gray-600 mb-6">
-                Click the button below to start the migration process. All students will be migrated to the SUITE system.
+                Students are migrated up to the available SUITE slots. After upgrading, run migration again to send the remaining students.
               </p>
 
               <button
@@ -295,7 +295,7 @@ export default function MigrateStudents() {
                 <div className="mt-6 p-4 bg-green-50 border border-green-200 rounded-lg">
                   <div className="flex items-center gap-3 mb-4">
                     <CheckCircle className="text-green-600" size={24} />
-                    <h3 className="font-semibold text-green-900">Export Successful</h3>
+                    <h3 className="font-semibold text-green-900">{portalResultStudents.failedCount > 0 ? 'Export Partially Successful' : 'Export Successful'}</h3>
                   </div>
                   <div className="grid grid-cols-2 gap-4 text-sm">
                     <div>
@@ -346,7 +346,7 @@ export default function MigrateStudents() {
                 <div className="mt-6 p-4 bg-purple-50 border border-purple-200 rounded-lg">
                   <div className="flex items-center gap-3 mb-4">
                     <CheckCircle className="text-purple-600" size={24} />
-                    <h3 className="font-semibold text-purple-900">Export Successful</h3>
+                    <h3 className="font-semibold text-purple-900">{portalResultStaff.failedCount > 0 ? 'Export Partially Successful' : 'Export Successful'}</h3>
                   </div>
                   <div className="grid grid-cols-2 gap-4 text-sm">
                     <div>

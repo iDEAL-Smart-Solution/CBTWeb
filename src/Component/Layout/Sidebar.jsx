@@ -157,7 +157,7 @@ export default function Sidebar({ isOpen, setIsOpen }) {
       </div>
 
       <div className="bg-gray-200 text-center">
-        <small className="text-gray-500 font-bold">Version 3.1</small>
+        <small className="text-gray-500 font-bold">Version 3.2</small>
       </div>
     </aside>
   );

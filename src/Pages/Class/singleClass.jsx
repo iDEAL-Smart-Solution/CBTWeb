@@ -27,7 +27,14 @@ export default function SingleClass() {
                         <p className="text-gray-600">Class details not found.</p>
                     </div>
                 ) : (
-                    <SingleClassTemplate students={singleClass} onDeactivated={() => fetchSingleClass(id)} />
+                    <SingleClassTemplate students={singleClass} onDeactivated={(studentId, isActive) => {
+                        schClass.setSingleClass({
+                            ...singleClass,
+                            listOfStudents: singleClass.listOfStudents.map((student) =>
+                                student.id === studentId ? { ...student, isActive } : student
+                            ),
+                        });
+                    }} />
                 )}
             </div>
         </div>

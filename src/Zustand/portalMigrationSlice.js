@@ -9,7 +9,7 @@ const usePortalMigrationStore = create((set) => ({
   error: null,
 
   exportStudentsToPortal: async () => {
-    set({ loadingStudents: true, error: null });
+    set({ loadingStudents: true, error: null, resultStudents: null });
     try {
       const schoolId = sessionStorage.getItem('SchoolId');
       if (!schoolId) {
@@ -35,7 +35,7 @@ const usePortalMigrationStore = create((set) => ({
   },
 
   exportStaffToPortal: async () => {
-    set({ loadingStaff: true, error: null });
+    set({ loadingStaff: true, error: null, resultStaff: null });
     try {
       const schoolId = sessionStorage.getItem('SchoolId');
       if (!schoolId) {

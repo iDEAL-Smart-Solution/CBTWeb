@@ -6,7 +6,7 @@ const useSuitMigrationStore = create((set) => ({
   result: null,
   error: null,
   migrateStudents: async () => {
-    set({ loading: true, error: null });
+    set({ loading: true, error: null, result: null });
     try {
       const schoolId = sessionStorage.getItem('SchoolId');
       if (!schoolId) {

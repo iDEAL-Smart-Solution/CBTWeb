@@ -30,7 +30,7 @@ export default function SingleClassTemplate({ students, onDeactivated }) {
 
             if (res.success) {
                 showSuccess(res.message);
-                onDeactivated?.();
+                onDeactivated?.(confirm.id, confirm.mode === "reactivate");
             } else {
                 showError(res.message);
             }
